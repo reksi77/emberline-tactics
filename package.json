@@ -1,0 +1,1 @@
+{"description":"Emberline — Banners of the Ashen Ford: a turn-based tactics campaign in three maps","name":"emberline-tactics","private":true,"scripts":{"serve":"node serve.ts","start":"node main.ts"},"type":"module","version":"1.0.0"}
